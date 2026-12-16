@@ -18,9 +18,9 @@
 
 <h2 align="center">Let's take a sports break to 💡spark the imagination:</h2>
 
-### 🏀 points[^1] are added when the basketball's center crosses the hoop from above &thinsp;&mdash;&thinsp; a&nbsp;definite `true` or `false` in this sport but&thinsp;&hellip;&thinsp;🎯
+### 🏀 points[^🏀] are added when the basketball's center crosses the hoop from above &thinsp;&mdash;&thinsp; a&nbsp;definite `true` or `false` in this sport but&thinsp;&hellip;&thinsp;🎯
 
-[^1]: One, two, or three, depending on the distance of the throw and the game situation.
+[^🏀]: One, two, or three, depending on the distance of the throw and the game situation.
 
 <table><tr valign="top"><td>
 <picture><img alt="&nbsp; Archery target with arrors" src="https://github.com/BYTESHAUS/read-write/blob/main/README%2B/_rsc/_img/illus/_sports/archery_pixabay.com_christianplass.png" /></picture>
