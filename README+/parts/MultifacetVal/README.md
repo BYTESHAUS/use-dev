@@ -3,7 +3,7 @@
 <p dir="rtl">?Gauges&nbsp;-<br />!<b>300</b>&nbsp;-<br />
 ?What 300&nbsp;-<br />?What gauges&nbsp;-</p>
 
- You may find the folklore right above dull, but not pointless:
+ ### You may find the folklore right above dull, but not pointless:
  
 > ### **Math deals with <mark>abstract numbers</mark>** (<samp>_numerus numerans_</samp>) and **computers operate on pure digits**,
 > <h4 align="center">but not software developers and users:</h4>
@@ -42,7 +42,7 @@ Coding like `const OuterSpace_Baseline_Kelvin = 2.7` is univocal but inflexible 
 <details><summary><ins>&nbsp;<i>Pound-force</i> [lbf] taken for <i>Newton</i> [N] destroyed the NASA Mars Climate Observer in 1999.&nbsp;</ins></summary>
 &nbsp;
  
-NASA part of the software relied on metric data from the "contractor" (the report doesn't name the known company, and neither do I). Still, the latter sent thrust in the _US Customary units_, based on the good old British **Imperial Pound**. Thus the poor
+NASA's software part relied on metric data from the "contractor" (the report doesn't name the known company, and neither do I). Still, the latter sent thrust in the _US Customary units_, based on the good old British **Imperial Pound**. Thus the poor
 [Mars Climate Orbiter](https://en.wikipedia.org/wiki/Mars_Climate_Orbiter)<sup><b>w</b></sup> was put below the "survival altitude" orbit. 
 
 ```mermaid
@@ -202,4 +202,4 @@ It applies to common-zero factored units, for example:
 ``` var sum = Length.Meter(1) + Length.Centimeter(2)```
 
  ___________\
-🔚 🌕 2024..2026.. Byteshausmeister 🚧🚧🚧 WORK in PROGRESS 🚧🚧🚧 ...
+🔚 <samp>🌕 2024..2026.. Byteshausmeister 🚧🚧🚧 WORK in PROGRESS 🚧🚧🚧 ...</samp>
