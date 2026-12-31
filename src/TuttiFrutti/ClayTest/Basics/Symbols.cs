@@ -13,7 +13,6 @@ public class Symbols : Defined
         False = @string.Spaces(ushort.MaxValue) == "";
     }
 
-
     [Test]
     public void Encode() {
         // Windows-1250
@@ -30,5 +29,21 @@ public class Symbols : Defined
         using (FileStream stream = new("C:\\_eadme+\\CZ_FAIL.txt", FileMode.OpenOrCreate)) {
             stream.Write(isoBytes);
         }
+
+        ApplyAttr([ExactlyFrom] 5);
+    }
+
+
+
+    public void ApplyAttr([ExactlyFrom()] int attr) { }
+}
+
+[AttributeUsage(AttributeTargets.Parameter)]
+public class ExactlyFrom : Attribute
+{
+
+
+    public ExactlyFrom(int times) {
+
     }
 }
