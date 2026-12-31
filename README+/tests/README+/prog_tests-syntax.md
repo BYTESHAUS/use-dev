@@ -1,13 +1,13 @@
 # <picture><img alt="&nbsp;PROG TESTS &nbsp;&mdash;&thinsp;" src="https://github.com/byteshaus/read-write/blob/main/README+/_rsc/_img/logo/progtests/hor/bw-200px-rounded.png" /></picture>&thinsp;Syntax Improvement
 
-> ### Tests must meet tougher syntaсtic requirements than code they prove:
+> ### Tests must meet tougher (often contradictory) syntaсtic requirements than the code they prove:
 > ### 🧾 more readable
 > (since they provide entry to the logic and shall be readable for readers ) and
 > ### 🗜️ highly compact
 > (test coverage is SURPLUS by nature).
 > ### more hierarchical, shared and normalized 
 > (as derivative of _highly compact_ requirement)
-> ### 🔬 written more accurately and reliable
+> ### 🔬 written more accurately and reliably
 > since we won't write tests of tests.
 
 THE Only exception are HIGH-LEVEL TDDesign scripts
