@@ -30,10 +30,10 @@ void IsExtensionsDemo(string? title, N? id, Book? book) where N : INumber<N> {
 }
 ```
 
-### References of use
+### Use cases
 
 + [<samp>⭐<b>ISie</b>⭐</samp>&nbsp; extensions](../../parts/extensions/ISie/README.md) checks run on nullable things,
 + your features in any language.
 
 <div align="right">___________<br />
-🌛 <samp>.. 2024-2026.. <b>B</b>yteshausmeister</samp>🔚</div>
+🌛 <samp>.. 2024-2027.. <b>B</b>yteshausmeister</samp>🔚</div>
