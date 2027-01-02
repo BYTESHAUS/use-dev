@@ -2,7 +2,7 @@
 
 ## Classic aggregation
 
-As [Microsoft guidelines](https://docs.microsoft.com/en-us/archive/msdn-magazine/2009/february/patterns-wpf-apps-with-the-model-view-viewmodel-design-pattern)<sup>🪟</sup> suggest ViewModels will usually straightforwardly aggregate Models:
+As [Microsoft guidelines](https://docs.microsoft.com/en-us/archive/msdn-magazine/2009/february/patterns-wpf-apps-with-the-model-view-viewmodel-design-pattern)<sup>🪟</sup> suggest ViewModels shall straightforwardly aggregate Models:
 
 <details><summary><ins>&nbsp;<b>Example: Book with Editor VM &thinsp;&ndash;&thinsp; sketch</b>&nbsp;</ins></summary>
 &nbsp;
@@ -35,7 +35,7 @@ As [Microsoft guidelines](https://docs.microsoft.com/en-us/archive/msdn-magazine
   ```
 </details>
 
-This practice isn't foul but leaves an itchy call of "Don't repeat yourself". 
+This practice is neither foul nor ignorant but leaves an itchy call of "_Don't repeat yourself_". 
 Furthermore, there can be more ViewModels: *BookViewer* for display, *BookAbstract* for listing, and *NewBook* for creation, all multiplying the mere propagation of the same properties.
 
 ## Inheritance variant
@@ -59,7 +59,7 @@ An issue with inheritance is that C# prevents pure downcasting, but there are wo
 ### What about the base ViewModel
 
 In the classic realization, ViewModel will reasonably extend the commonly named `ViewModelBase` with everyday functionality, like notifications. 
-`C#` doesn't support multi-inheritance, so a base is much more suitable for aggregation (injection), thus freeing the place for the model as the root. 
+`C#` doesn't support multiple inheritance, so a base is much more suitable for aggregation (injection), thus freeing the place for the model as the root. 
 
 ### Contraindications
 
@@ -72,8 +72,8 @@ Inheriting miscellaneous ViewModels from the root Model for different needs may 
 
 ## Alternatives
 
-+ 3d party frameworks and libraries provide their own _prêt-à-porter_ MVVM suites. 
++ Third party frameworks and libraries provide their own _prêt-à-porter_ MVVM suites. 
 + You may select another, more suitable and advanced option or your own design pattern.
 
 ___________\
-🔚 🌕 2023..2026 .. 
+🔚 🌕 2023..2027..  <samp><b>B</b>yteshausmeister</samp>
