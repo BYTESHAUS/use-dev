@@ -9,7 +9,7 @@ It's enough for flat, unsophisticated forms, but **mundane tasks meet**:
 * tied and calculated values,
 * groups and hierarchies of cross-dependent ViewModels, 
 * axiomatic reuse of notification logic and schemes,
-* diverse notifications mechanism (not only _PropertyChanged_),
+* diverse notification mechanisms (not only _PropertyChanged_),
 * redundancies and unwanted repetitions.
 
 <details><summary><ins>&nbsp;<b>And then if a ViewModel were printed on a board it would look like:</b>&nbsp;</ins></summary></summary>
@@ -42,7 +42,7 @@ interface IOrchestrating
 }
 ```
 
-**Besides the order, such an approach will add up to the next possibilities:**
+**Besides the order, such an approach will add up to the following possibilities:**
 
 + optimization (e.g., blackout notifications for hidden UI parts or for testing of layout),
 + straight "hot swap" of notification schemes (either preprogrammed or at runtime),
@@ -58,8 +58,10 @@ interface IOrchestrating
 There are other ways to improve notification and its realization, but they aren't orchestration:
 
 + Everithing that [ReactiveX](https://reactivex.io/)<sup>🔗</sup> can do.
-+ Any wiring on the _View_.
++ Any wiring within the _View_.
 + [Model & ViewModel cohesion](mvvm-vmodel_cohesion.md)
 
 ___________\
-🔚 🌕 2023-2026.. images credit: bigmessowires.com
+🔚 🌕 2023-2027.. Byteshausmeister[^img]
+
+[^img]: images credit: bigmessowires.com
